@@ -1,0 +1,78 @@
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: dimgray;
+}
+
+.app{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.ring-block{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.scores{
+    font-size: 48px;
+    color: white;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+}
+
+.scores::before{
+    content: "";
+    position: absolute;
+    left: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100px;
+    height: 100px;
+    background-image: url('./images/2.png');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+#gollum{
+    width: 200px;
+    height: 200px;
+    background-image: url('./images/1.jpg');
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.lovely{
+    color: white;
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.lovely-block{
+    display: flex;
+    gap: 30px;
+}
